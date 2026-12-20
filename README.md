@@ -1,6 +1,6 @@
 # Nimra Rahman
 
-**AI & Cybersecurity Research · Trustworthy AI · Provenance Security · Human-Centred Systems**
+**Telecommunication Engineer | M.S. Information Security | AI/ML & Cybersecurity Research**
 
 I am a Telecommunication Engineer with a Master's degree in Information Security from **NED University of Engineering and Technology**. My work brings together cybersecurity, machine learning, and trustworthy computing. I build and evaluate research prototypes that investigate how AI-enabled systems can support security analysis and dependable decision-making—particularly when observations are incomplete, uncertain, or potentially manipulated.
 
@@ -44,9 +44,9 @@ A multi-track research prototype exploring operating-system provenance for threa
 
 [Repository](https://github.com/NimraRahman/MIRAGE)
 
-### [PRECOMMIT-TWIN — Cybersecurity-Aware Rehabilitation Research](https://github.com/NimraRahman/Precommit)
+### [PRECOMMIT-TWIN — Human-Centred, Cybersecurity-Aware Digital-Twin Research for Upper-Limb Stroke Rehabilitation](https://github.com/NimraRahman/Precommit)
 
-A human-centred research prototype investigating multimodal wearable-sensor assessment, sensor-integrity evaluation, and trust-controlled updates to a rehabilitation-oriented virtual movement-score state.
+A human-centred, cybersecurity-aware digital-twin research prototype investigating multimodal wearable-sensor assessment, sensor-integrity evaluation, and trust-controlled updates to a rehabilitation-oriented virtual movement-score state.
 
 **Research focus:** upper-limb rehabilitation assessment, sensor fusion, controlled signal manipulation, uncertainty, and integrity-aware state updates.
 
