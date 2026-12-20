@@ -2,7 +2,7 @@
 
 **Information Security | AI/ML & Cybersecurity Researcher | Telecommunication Engineer**
 
-I am a Telecommunication Engineer with a Master's degree in Information Security from **NED University of Engineering and Technology**. My work brings together cybersecurity, machine learning, and trustworthy computing. I build and evaluate research prototypes that investigate how AI-enabled systems can support security analysis and dependable decision-making—particularly when observations are incomplete, uncertain, or potentially manipulated.
+I am a Telecommunication Engineer with a Master's degree in Information Security from **NED University of Engineering and Technology**. My work brings together cybersecurity, machine learning, and trustworthy computing. I had build and evaluated mutiple research prototypes that investigate how AI-enabled systems can support security analysis and dependable decision-making.
 
 My approach emphasises reproducible experiments, transparent evaluation, careful interpretation of results, and clear documentation of limitations.
 
