@@ -1,189 +1,111 @@
-# Engr. Nimra Rahman
+# Nimra Rahman
 
-### Artificial Intelligence, Explainable AI, Cybersecurity, Machine Learning, Trustworthy AI, Human-Centred AI, Digital Twins, Federated Learning, Intelligent Healthcare Systems, AI-driven systems, Network security.
+**AI & Cybersecurity Research · Trustworthy AI · Provenance Security · Human-Centred Systems**
+
+I am a Telecommunication Engineer with a Master's degree in Information Security from **NED University of Engineering and Technology**. My work brings together cybersecurity, machine learning, and trustworthy computing. I build and evaluate research prototypes that investigate how AI-enabled systems can support security analysis and dependable decision-making—particularly when observations are incomplete, uncertain, or potentially manipulated.
+
+My approach emphasises reproducible experiments, transparent evaluation, careful interpretation of results, and clear documentation of limitations.
 
 <p align="left">
-<a href="https://www.linkedin.com/in/nimra-rahman-8a421a254/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/NimraRahman">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+  <a href="https://www.linkedin.com/in/nimra-rahman-8a421a254/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:nimrarahman37@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/NimraRahman?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=flat&logo=github&logoColor=white" alt="GitHub repositories"></a>
 </p>
 
-## Research Profile
+---
 
-I am a hard-working professional committed to trustworthy computing, with a focus on developing reliable, interpretable, and fail-safe AI architectures for high-stakes cybersecurity applications.
+## Research interests
 
-My academic trajectory combines foundations of **telecommunications and computer networks** with graduate-level study in **information security** and hands-on experience in cybersecurity, machine learning, and research.
+- **AI and machine learning for cybersecurity:** provenance-based threat analysis, intrusion detection research, anomaly analysis, and forensic evidence acquisition.
+- **Trustworthy and explainable AI:** uncertainty estimation, model reliability, robustness, interpretability, and human oversight.
+- **Cybersecurity of intelligent systems:** observation integrity, sensor and data manipulation, secure state management, and resilience.
+- **Human-centred AI and digital twins:** AI-enabled decision support and trustworthy virtual-state updates in rehabilitation-oriented research.
+- **Network and application security:** network security, vulnerability analysis, and secure software practices.
 
-My long term research interest is to investigate how **AI and data-driven methods can improve the detection, analysis, explainability, and resilience of cybersecurity threats**, while addressing practical challenges such as adversarial behavior, model reliability, data imbalance, and interpretability.
+## Selected research projects
 
-### Research Interests
+### [NEXUS — Budget-Aware Security Evidence Acquisition](https://github.com/NimraRahman/NEXUS)
 
-* Artificial Intelligence & Machine Learning for Cybersecurity
-* Explainable AI (XAI) for Security
-* Network Security & Intrusion Detection
-* Application & Software Security
-* Vulnerability Detection and Security Analytics
-* Anomaly & Threat Detection
-* Adversarial Machine Learning
+An empirical study of how missing, delayed, and unreliable host telemetry affects provenance-based security analysis and post-alert forensic evidence acquisition. The experiments use DARPA Transparent Computing data across **Windows, Linux, and FreeBSD**.
+
+**Research focus:** observation-fault analysis, evidence-acquisition policies, equal unique-record budgets, and pagination-order sensitivity.
+
+**Research positioning:** an empirical and methodological study—not a state-of-the-art or production-ready intrusion-detection system.
+
+[Repository](https://github.com/NimraRahman/NEXUS) · [Results and contributions](https://github.com/NimraRahman/NEXUS/blob/main/docs/Experiments%20Results%20and%20Contribution%20.md) · [2026 research comparison](https://github.com/NimraRahman/NEXUS/blob/main/docs/Research%20Comparison.md)
+
+### [MIRAGE — Provenance-Guided Threat Attribution and Experimental Cyber Defence](https://github.com/NimraRahman/MIRAGE)
+
+A multi-track research prototype exploring operating-system provenance for threat attribution, resource-mediated investigation, missing-telemetry stress tests, graph analysis, and defensive intervention trade-offs. A separate synthetic reinforcement-learning track studies adaptive cyber-deception.
+
+**Research focus:** provenance graphs, cross-campaign attribution, incomplete telemetry, graph-context features, intervention safety, and PPO-based policy exploration.
+
+**Research positioning:** the real-data provenance experiments and synthetic PPO simulator are separate tracks. MIRAGE is not a deployed operating-system defence system.
+
+[Repository](https://github.com/NimraRahman/MIRAGE)
+
+### [PRECOMMIT-TWIN — Cybersecurity-Aware Rehabilitation Research](https://github.com/NimraRahman/Precommit)
+
+A human-centred research prototype investigating multimodal wearable-sensor assessment, sensor-integrity evaluation, and trust-controlled updates to a rehabilitation-oriented virtual movement-score state.
+
+**Research focus:** upper-limb rehabilitation assessment, sensor fusion, controlled signal manipulation, uncertainty, and integrity-aware state updates.
+
+**Research positioning:** the current implementation is a virtual movement-score-state prototype, not a complete anatomical or biomechanical digital twin; it has not been clinically validated.
+
+[Repository](https://github.com/NimraRahman/Precommit)
+
+### [QUEST — Quantifying Uncertainty in Emergency System Triage](https://github.com/NimraRahman/QUEST-Quantifying-Uncertainty-in-Emergency-System-Triage-)
+
+An experimental decision-support prototype investigating predictive uncertainty and human-in-the-loop escalation in emergency-dialogue processing.
+
+**Research focus:** Monte Carlo Dropout, predictive entropy, uncertainty-aware gating, and human oversight in high-stakes workflows.
+
+**Research positioning:** an experimental research prototype, not a clinically validated medical device or a replacement for emergency professionals.
+
+[Repository](https://github.com/NimraRahman/QUEST-Quantifying-Uncertainty-in-Emergency-System-Triage-)
 
 ---
 
-# Research & Publications
+## Publication
 
-## 📄 Peer-Reviewed Publication
+**Advances in Brain-Computer Interface for Decoding Speech Imagery from EEG Signals: A Systematic Review**  
+*Cognitive Neurodynamics, Springer, 2024.*
 
-### Advances in Brain-Computer Interface for Decoding Speech Imagery from EEG Signals: A Systematic Review
+The review examines EEG-based imagined-speech decoding, including signal-processing methods, machine-learning and deep-learning approaches, datasets, evaluation practices, and open research challenges.
 
-**Cognitive Neurodynamics — Springer, 2024**
+[Read the publication](https://link.springer.com/article/10.1007/s11571-024-10167-0)
 
-<a href="https://link.springer.com/article/10.1007/s11571-024-10167-0">
-🔗 View Publication
-</a>
+## Research experience
 
-**Research contribution:** Systematic analysis of EEG-based Brain-Computer Interface approaches for speech-imagery decoding, including signal processing techniques, machine/deep learning approaches, datasets, evaluation strategies, and challenges in EEG-based communication systems.
+**Thought-to-Text Conversion Using Deep Learning** · Undergraduate Final Year Design Project, 2023–2024
 
----
+Worked on an imagined-speech research prototype combining EEG signal analysis, deep-learning experimentation, Arduino-based hardware, AWS IoT Cloud communication, and a Flask application for system integration and visualisation.
 
-# Research Experience
+## Technical toolkit
 
-## EEG-Based Brain-Computer Interface & Deep Learning
+| Area | Tools and technologies |
+|---|---|
+| Programming and data analysis | Python, C, C++, SQL, NumPy, scikit-learn, MATLAB |
+| Machine learning and signal processing | TensorFlow/Keras, MNE-Python, model evaluation, feature engineering |
+| Cybersecurity | Nmap, Burp Suite, Metasploit, Nessus, SonarQube |
+| Networking | TCP/IP, DNS, DHCP, ARP, VLANs, VPNs, LAN/WAN, Wireshark, Cisco Packet Tracer |
+| Development and research workflow | Linux, Windows, macOS, Git, GitHub, Jupyter, Google Colab |
 
-**Undergraduate Final Year Design Project | 2023–2024**
+## Education
 
-### Thought-to-Text Conversion Using Deep Learning
+- **Master of Science in Information Security** — NED University of Engineering and Technology
+- **Bachelor of Engineering in Telecommunication Engineering** — NED University of Engineering and Technology
 
-Developed an integrated **EEG–Deep Learning–IoT–Cloud system** for imagined-speech decoding.
+## Research approach
 
-**Research & Technical Contributions**
+I aim to make research claims traceable to experiments and evidence. My typical workflow is:
 
-* Investigated approaches for **EEG signal analysis and imagined-speech classification**.
-* Prepared and evaluated datasets for machine/deep learning experimentation.
-* Conducted model training, testing, and performance evaluation.
-* Integrated **Arduino hardware with AWS IoT Cloud** for communication of decoded outputs.
-* Developed a Flask-based application for system-level integration and visualization.
-* Contributed to the systematic literature review and technical documentation.
+**Research problem → Literature review → Research questions → Dataset and protocol design → Implementation → Evaluation → Error and limitation analysis → Reproducibility and documentation**
 
-**Research themes:** Brain-Computer Interfaces · EEG · Deep Learning · Signal Processing · IoT · Cloud Computing
+I am particularly interested in research opportunities and collaborations in **AI for cybersecurity, trustworthy and explainable machine learning, provenance-based security, and human-centred intelligent systems**.
 
----
+## Contact
 
-# Cybersecurity Research Direction
-
-My current research interests focus on developing **data-driven and explainable approaches to cybersecurity**, particularly:
-
-### AI/ML for Cybersecurity
-
-Investigating machine learning methods for threat detection, anomaly detection, security classification, and automated analysis.
-
-### Explainable Cybersecurity
-
-Exploring XAI methods to make security models more interpretable and help analysts understand why models classify events as malicious or benign.
-
-### Network Security
-
-Investigating network traffic characteristics, intrusion detection, anomaly detection, and security analytics.
-
-### Application Security
-
-Exploring vulnerability identification, secure software development, automated security analysis, and application-layer attacks.
-
----
-
-# Selected Technical Projects
-
-| Research / Technical Area | Project                                                                                                                                                                                     |
-| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cryptography              | <a href="https://github.com/NimraRahman/Projects-codes/blob/main/encrypt%20and%20decrypt.cpp">AES Encryption & Decryption</a>                                                               |
-| Algorithms                | <a href="https://github.com/NimraRahman/Projects-codes/blob/main/Optimized%20Shortest%20Path%20Finder%20(point-to-point).c">Shortest Route Finder</a>                                       |
-| Network Engineering       | <a href="https://www.linkedin.com/posts/nimra-rahman-8a421a254_developed-voip-network-showing-client-connectivity-activity-7202644348109307904-dxFJ">VoIP Network — Cisco Packet Tracer</a> |
-| Network Communication     | <a href="https://www.linkedin.com/posts/nimra-rahman-8a421a254_voip-call-setup-by-asterisk-on-vm-using-udp-activity-7215432929282314240-pUAq">VoIP using Asterisk</a>                       |
-| IoT & Cloud               | Arduino + AWS IoT Integration                                                                                                                                                               |
-| Security Management       | Oracle APEX Cybersecurity Operations Application                                                                                                                                            |
-
----
-
-# Research Projects in Development
-
-## 🔬 Explainable AI for Cybersecurity
-
-Exploring interpretable machine learning techniques for security classification and threat detection, with emphasis on understanding model decisions and identifying influential features.
-
-**Planned methods:** SHAP · LIME · Feature Importance · Model Evaluation
-
----
-
-## 🔎 Machine Learning for Threat Detection
-
-Investigating machine learning approaches for identifying anomalous and potentially malicious network traffic.
-
-**Research considerations:**
-Dataset imbalance · Feature engineering · Classification · False positives · Model robustness · Explainability
-
----
-
-## 🔐 Cryptography & Post-Quantum Security
-
-Exploring modern cryptographic concepts, quantum cryptography, and emerging approaches to cryptographic security.
-
----
-
-# Technical Skills
-
-### Programming & Data Science
-
-Python · C · C++ · SQL · Scikit-learn · NumPy · MATLAB
-
-### Cybersecurity
-
-Nmap · Burp Suite · Metasploit · Nessus · SonarQube
-
-### Networking & Security
-
-TCP/IP · DNS · DHCP · ARP · VLANs · VPNs · LAN/WAN · Wireshark · Cisco Packet Tracer
-
-### Security Standards
-
-NIST CSF · ISO/IEC 27001 · CIS Controls · PCI DSS · HIPAA · GDPR
-
-### Systems & Virtualization
-
-Linux · Windows · macOS · VMware · VirtualBox
-
-### Research Methods
-
-Literature Review · Data Analysis · Experimental Evaluation · Technical Documentation · Research Writing
-
----
-
-# Research Methodology
-
-My research workflow generally follows:
-
-**Problem Identification → Literature Review → Research Gap → Research Question → Dataset/Experiment Design → Method Development → Evaluation → Explainability/Analysis → Conclusions → Future Research**
-
----
-
-# Academic & Professional Development
-
-* Master's in Information Security — NED University of Engineering and Technology
-* B.E. Telecommunication Engineering — NED University of Engineering and Technology
-* Application Security / Cybersecurity Experience
-* Cybersecurity Research Experience
-* Peer-Reviewed Publication
-
----
-
-# Research Collaboration
-
-I am interested in collaborating with researchers, faculty members, and students working in:
-
-**Cybersecurity · AI/ML Security · Network Security · Application Security · Explainable AI · Security Analytics · Threat Detection**
-
-📧 **Email:** [nimrarahman37@gmail.com](mailto:nimrarahman37@gmail.com)
-
-<a href="https://www.linkedin.com/in/nimra-rahman-8a421a254/">
-LinkedIn Profile
-</a>
+- **Email:** [nimrarahman37@gmail.com](mailto:nimrarahman37@gmail.com)
+- **LinkedIn:** [Nimra Rahman](https://www.linkedin.com/in/nimra-rahman-8a421a254/)
+- **GitHub:** [NimraRahman](https://github.com/NimraRahman)
