@@ -63,3 +63,5 @@ This map describes how each existing project relates to the broader Evidence-Ass
 NEXUS and MIRAGE are the primary foundation for the proposed cybersecurity study. FEMAIR contributes a separate privacy-aware learning direction. PRECOMMIT-TWIN and QUEST provide cross-domain experience with observation integrity, uncertainty and human oversight. Fingerprint PAD remains an adjacent biometric-security contribution.
 
 No project should inherit another project's performance metrics, security guarantees or validation claims.
+
+For the evidence currently available, known gaps and project-specific repeatability requirements, see the [portfolio reproducibility and evidence register](reproducibility-and-evidence.md).
