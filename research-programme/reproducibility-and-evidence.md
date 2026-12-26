@@ -51,6 +51,8 @@ Each project should make the following inspectable:
 - [QUEST](https://github.com/NimraRahman/QUEST-Quantifying-Uncertainty-in-Emergency-System-Triage-/blob/main/REPRODUCIBILITY.md)
 - [Fingerprint PAD and other manuscript-level work](manuscript-reproducibility.md)
 
+Run-manifest templates: [NEXUS](https://github.com/NimraRahman/NEXUS/blob/main/run-manifest.template.yaml) · [MIRAGE](https://github.com/NimraRahman/MIRAGE/blob/main/run-manifest.template.yaml) · [PRECOMMIT-TWIN](https://github.com/NimraRahman/Precommit/blob/main/run-manifest.template.yaml) · [FEMAIR](https://github.com/NimraRahman/FEMAIR-Federated-Explainable-Model-for-AI-Incident-Reporting/blob/main/run-manifest.template.yaml) · [QUEST](https://github.com/NimraRahman/QUEST-Quantifying-Uncertainty-in-Emergency-System-Triage-/blob/main/run-manifest.template.yaml) · [Fingerprint PAD](fingerprint-pad-run-manifest.template.yaml)
+
 ## Priority order
 
 ### 1. Resolve existing evidence-integrity issues
