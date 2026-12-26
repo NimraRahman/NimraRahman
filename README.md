@@ -90,6 +90,8 @@ An experimental decision-support prototype investigating predictive uncertainty 
 
 My manuscript-stage research on fingerprint presentation-attack detection investigates residual spatial-frequency modelling and multi-method explainability. This remains a separate biometric-security study rather than part of the provenance-based cyber-defence experiments.
 
+[Fingerprint PAD reproducibility notes and run manifest](https://github.com/NimraRahman/NimraRahman/blob/main/research-programme/manuscript-reproducibility.md#fingerprint-presentation-attack-detection).
+
 ---
 
 ## Publication
@@ -99,13 +101,15 @@ My manuscript-stage research on fingerprint presentation-attack detection invest
 
 The review examines EEG-based imagined-speech decoding, including signal-processing methods, machine-learning and deep-learning approaches, datasets, evaluation practices, and open research challenges.
 
-[Read the publication](https://link.springer.com/article/10.1007/s11571-024-10167-0)
+[Read the publication](https://link.springer.com/article/10.1007/s11571-024-10167-0) · [Review reproducibility notes](https://github.com/NimraRahman/NimraRahman/blob/main/research-programme/manuscript-reproducibility.md#eeg-imagined-speech-systematic-review)
 
 ## Research experience
 
 **Thought-to-Text Conversion Using Deep Learning** · Undergraduate Final Year Design Project, 2023–2024
 
 Worked on an imagined-speech research prototype combining EEG signal analysis, deep-learning experimentation, Arduino-based hardware, AWS IoT Cloud communication, and a Flask application for system integration and visualisation.
+
+[Technical reproducibility notes](https://github.com/NimraRahman/NimraRahman/blob/main/research-programme/manuscript-reproducibility.md#undergraduate-thought-to-text-design-project).
 
 ## Technical toolkit
 
