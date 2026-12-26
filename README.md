@@ -28,6 +28,8 @@ My approach emphasises reproducible experiments, transparent evaluation, careful
 
 ## Selected research projects
 
+### Core cybersecurity research
+
 ### [NEXUS — Budget-Aware Security Evidence Acquisition](https://github.com/NimraRahman/NEXUS)
 
 An empirical study of how missing, delayed, and unreliable host telemetry affects provenance-based security analysis and post-alert forensic evidence acquisition. The experiments use DARPA Transparent Computing data across **Windows, Linux, and FreeBSD**.
@@ -48,6 +50,8 @@ A multi-track research prototype exploring operating-system provenance for threa
 
 [Repository](https://github.com/NimraRahman/MIRAGE)
 
+### Supporting privacy-aware and explainable security research
+
 ### [FEMAIR — Federated Explainable Model for AI Incident Reporting](https://github.com/NimraRahman/FEMAIR-Federated-Explainable-Model-for-AI-Incident-Reporting)
 
 A supporting research prototype exploring federated learning, simplified secure aggregation using pairwise masking and additive secret-sharing concepts, SHAP-based explanations, and structured AI-agent security incident reporting.
@@ -57,6 +61,8 @@ A supporting research prototype exploring federated learning, simplified secure 
 **Research positioning:** experiments use a synthetic security dataset and simulated clients. The implementation is a research/teaching prototype, not a production cryptographic protocol, and it does not claim differential privacy.
 
 [Repository](https://github.com/NimraRahman/FEMAIR-Federated-Explainable-Model-for-AI-Incident-Reporting)
+
+### Cross-domain integrity and uncertainty research
 
 ### [PRECOMMIT-TWIN — Human-Centred, Cybersecurity-Aware Digital-Twin Research for Upper-Limb Stroke Rehabilitation](https://github.com/NimraRahman/Precommit)
 
@@ -77,6 +83,10 @@ An experimental decision-support prototype investigating predictive uncertainty 
 **Research positioning:** an experimental research prototype, not a clinically validated medical device or a replacement for emergency professionals.
 
 [Repository](https://github.com/NimraRahman/QUEST-Quantifying-Uncertainty-in-Emergency-System-Triage-)
+
+### Additional biometric-security research
+
+My manuscript-stage research on fingerprint presentation-attack detection investigates residual spatial-frequency modelling and multi-method explainability. This remains a separate biometric-security study rather than part of the provenance-based cyber-defence experiments.
 
 ---
 
