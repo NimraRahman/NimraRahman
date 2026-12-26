@@ -75,6 +75,10 @@ This page defines the research programme and maps existing work to it. It does n
 
 For project-specific methods, results and reproduction instructions, use the linked repositories.
 
+## Reproducibility and evidence
+
+The [portfolio reproducibility and evidence register](reproducibility-and-evidence.md) summarises existing artefacts and outstanding validation needs across the projects. The [manuscript reproducibility notes](manuscript-reproducibility.md) cover fingerprint PAD and other academic work without a separately located public repository.
+
 ## Repository links
 
 - [NEXUS — Budget-Aware Security Evidence Acquisition](https://github.com/NimraRahman/NEXUS)
