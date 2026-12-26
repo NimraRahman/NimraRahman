@@ -10,6 +10,8 @@ My approach emphasises reproducible experiments, transparent evaluation, careful
 
 [Explore the Evidence-Assured AI Cyber Defence research programme](https://github.com/NimraRahman/NimraRahman/tree/main/research-programme/) for the research questions, project-contribution map, methodology and roadmap.
 
+[View the portfolio reproducibility and evidence register](https://github.com/NimraRahman/NimraRahman/blob/main/research-programme/reproducibility-and-evidence.md) for project-by-project evidence, known validation limitations and the next independent checks.
+
 <p align="left">
   <a href="https://www.linkedin.com/in/nimra-rahman-8a421a254/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:nimrarahman37@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
