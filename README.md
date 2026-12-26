@@ -2,9 +2,13 @@
 
 **Information Security | AI/ML & Cybersecurity Researcher | Telecommunication Engineer**
 
-I am a Telecommunication Engineer with a Master's degree in Information Security from **NED University of Engineering and Technology**. I have built and evaluated multiple research prototypes investigating how AI-enabled systems can support security analysis and dependable decision-making.
+I am a Telecommunication Engineer with a Master's degree in Information Security from **NED University of Engineering and Technology**. My research focuses on **Evidence-Assured AI Cyber Defence for Intelligent and Connected Systems**: how AI-enabled security systems can make reliable, explainable and safe decisions when their supporting evidence is incomplete, delayed, manipulated or privacy-constrained. I have built and evaluated research prototypes across provenance-based security analysis, threat attribution, privacy-aware learning, sensor integrity and uncertainty-aware decision support.
 
 My approach emphasises reproducible experiments, transparent evaluation, careful interpretation of results, and clear documentation of limitations.
+
+**Research programme:** The central question connecting this work is how cyber-defence systems can preserve evidence reliability and response safety when digital observations cannot be assumed complete or trustworthy. The programme distinguishes core cybersecurity experiments from supporting cross-domain work; it does not present the separate repositories as one integrated system.
+
+[Explore the Evidence-Assured AI Cyber Defence research programme](https://github.com/NimraRahman/NimraRahman/tree/main/research-programme/) for the research questions, project-contribution map, methodology and roadmap.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/nimra-rahman-8a421a254/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -43,6 +47,16 @@ A multi-track research prototype exploring operating-system provenance for threa
 **Research positioning:** the real-data provenance experiments and synthetic PPO simulator are separate tracks. MIRAGE is not a deployed operating-system defence system.
 
 [Repository](https://github.com/NimraRahman/MIRAGE)
+
+### [FEMAIR — Federated Explainable Model for AI Incident Reporting](https://github.com/NimraRahman/FEMAIR-Federated-Explainable-Model-for-AI-Incident-Reporting)
+
+A supporting research prototype exploring federated learning, simplified secure aggregation using pairwise masking and additive secret-sharing concepts, SHAP-based explanations, and structured AI-agent security incident reporting.
+
+**Research focus:** privacy-aware distributed learning, interpretable security reporting, and explicit privacy assumptions.
+
+**Research positioning:** experiments use a synthetic security dataset and simulated clients. The implementation is a research/teaching prototype, not a production cryptographic protocol, and it does not claim differential privacy.
+
+[Repository](https://github.com/NimraRahman/FEMAIR-Federated-Explainable-Model-for-AI-Incident-Reporting)
 
 ### [PRECOMMIT-TWIN — Human-Centred, Cybersecurity-Aware Digital-Twin Research for Upper-Limb Stroke Rehabilitation](https://github.com/NimraRahman/Precommit)
 
