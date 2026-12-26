@@ -33,6 +33,8 @@ These are recorded manuscript experiment details. This document does not claim i
 8. Test capture-quality changes and image perturbations without test-set threshold tuning.
 9. Evaluate XAI faithfulness/stability across repeated runs, model randomisation checks and representative error categories.
 
+**Run record:** use the [fingerprint PAD run-manifest template](fingerprint-pad-run-manifest.template.yaml) to capture split hashes, model seeds, environment, threshold selection, per-sensor outputs and explainability-subset provenance.
+
 ### Next validation sequence
 
 Freeze the official LivDet 2015 protocol and a versioned per-image manifest. Reproduce the recorded seed-42 split and operating point before changing the method. Repeat training with independent model seeds while leaving the official test set untouched. Add matched baselines and one-factor ablations. Report per-sensor metrics with intervals and error analysis. Evaluate cross-sensor transfer and controlled capture/image robustness. Repeat XAI checks on a pre-specified test subset.
