@@ -1,0 +1,56 @@
+schema_version: "1.0"
+project: "Fingerprint presentation-attack detection"
+manuscript_version: "TODO"
+code:
+  git_commit_or_archive_id: "TODO"
+  training_script: "TODO"
+dataset:
+  name: "LivDet 2015"
+  official_protocol_reference: "TODO"
+  training_pool_count: 17914
+  train_count: 14331
+  validation_count: 3583
+  official_test_count: 10443
+  split_seed: 42
+  per_image_split_manifest_sha256: "TODO"
+  sensor_counts:
+    CrossMatch: 2948
+    DigitalPersona: 2500
+    GreenBit: 2495
+    HiScan: 2500
+preprocessing:
+  image_size: "160x160"
+  grayscale: true
+  clahe_parameters: "TODO"
+  augmentation_parameters: "TODO"
+model:
+  architecture_revision: "TODO"
+  model_seed: "TODO"
+  residual_spatial_branch: "TODO"
+  haar_dwt_configuration: "one-level Haar"
+  se_attention_configuration: "TODO"
+  fusion_configuration: "TODO"
+threshold:
+  selection_rule: "validation APCER-constrained"
+  target_apcer: "TODO"
+  selected_threshold: "TODO"
+evaluation:
+  baselines: []
+  ablations: []
+  per_sensor_metrics: {}
+  independent_training_seeds: []
+  confidence_interval_method: "TODO"
+explainability:
+  methods: ["Grad-CAM", "Integrated Gradients", "LIME", "SHAP"]
+  evaluation_subset_manifest_sha256: "TODO"
+  deletion_insertion_protocol: "TODO"
+  stability_protocol: "TODO"
+environment:
+  python: "TODO"
+  package_versions_or_freeze_sha256: "TODO"
+outputs:
+  predictions: "TODO"
+  metrics: "TODO"
+  figure_manifest_sha256: "TODO"
+known_deviations_or_warnings:
+  - "Do not commit restricted fingerprint images or claim independent-seed uncertainty unless evaluated"
