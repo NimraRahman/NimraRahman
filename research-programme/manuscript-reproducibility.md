@@ -39,7 +39,7 @@ These are recorded manuscript experiment details. This document does not claim i
 
 Freeze the official LivDet 2015 protocol and a versioned per-image manifest. Reproduce the recorded seed-42 split and operating point before changing the method. Repeat training with independent model seeds while leaving the official test set untouched. Add matched baselines and one-factor ablations. Report per-sensor metrics with intervals and error analysis. Evaluate cross-sensor transfer and controlled capture/image robustness. Repeat XAI checks on a pre-specified test subset.
 
-**Repository status:** a separate fingerprint PAD repository was not identified in the connected GitHub repository inventory during this update. The plan is recorded here rather than creating or altering an unverified repository.
+**Repository status:** I currently maintain the fingerprint PAD reproducibility notes in this research-programme documentation; a dedicated public repository for the manuscript experiments is not linked here.
 
 ## EEG imagined-speech systematic review
 
